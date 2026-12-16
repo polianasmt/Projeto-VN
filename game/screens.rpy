@@ -96,9 +96,16 @@ style frame:
 ## https://www.renpy.org/doc/html/screen_special.html#say
 
 screen say(who, what):
+    style_prefix "say"
 
     window:
         id "window"
+        xsize 1920
+        ysize 240
+        xalign 0.5
+        yalign 1.0
+        yoffset -45
+        background Transform("gui/textbox.png", xsize=1920, ysize=240)
 
         if who is not None:
 

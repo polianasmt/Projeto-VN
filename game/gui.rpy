@@ -141,11 +141,21 @@ define gui.namebox_tile = False
 ## O posicionamento do diálogo em relação à caixa de texto. Esse pode ser um
 ## número inteiro de pixels em relação ao lado esquerdo ou superior da caixa de
 ## texto, ou 0,5 em relação ao centro.
-define gui.dialogue_xpos = 402
-define gui.dialogue_ypos = 75
+#define gui.dialogue_xpos = 402
+#define gui.dialogue_ypos = 75
 
+## Diálogo #####################################################################
+
+define gui.dialogue_xpos = 140
+define gui.dialogue_ypos = 70
+define gui.dialogue_width = 1640
+define gui.dialogue_text_xalign = 0.0
+
+define gui.name_xpos = 140
+define gui.name_ypos = 10
+define gui.name_xalign = 0.0
 ## A largura máxima do texto da caixa de diálogo, em pixels.
-define gui.dialogue_width = 1116
+#define gui.dialogue_width = 1116
 
 ## O alinhamento horizontal do texto da caixa de diálogo. Pode ser 0,0 para
 ## alinhado à esquerda, 0,5 para centralizado e 1,0 para alinhado à direita.
