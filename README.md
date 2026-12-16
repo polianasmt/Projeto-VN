@@ -4,7 +4,7 @@ Um pequeno projeto de visual novel/otome desenvolvido em **Ren'Py**, criado como
 
 > “O que existe além da janela?”
 
-## 🌙 Sobre o projeto
+## Sobre o projeto
 
 **The Cat Beyond the Window** é uma visual novel com atmosfera romântica, delicada e levemente misteriosa.  
 O projeto acompanha uma protagonista em seus primeiros encontros com **Ryu**, um personagem enigmático com traços felinos e uma presença calma, charmosa e um pouco suspeita.
@@ -22,6 +22,7 @@ Este repositório foi criado principalmente para estudar:
 ## ✨ Status
 
 🚧 Projeto em desenvolvimento.
+### V 0.1.1
 
 Atualmente estou estudando e implementando:
 
@@ -30,7 +31,7 @@ Atualmente estou estudando e implementando:
 - [x] Sprite do Ryu
 - [x] Side image da protagonista
 - [x] Troca de expressões
-- [x] Música de fundo
+- [ ] Música de fundo
 - [x] Customização inicial do menu
 - [ ] Sistema de escolhas
 - [ ] Sistema de afinidade
@@ -70,7 +71,7 @@ git clone https://github.com/seu-usuario/seu-repositorio.git
 Este é um projeto pessoal de estudo.
 Sprites, backgrounds, músicas e elementos visuais podem ser alterados ao longo do desenvolvimento.
 
-🤍 Créditos
+### Créditos
 
 Desenvolvido por Poliana.
 
