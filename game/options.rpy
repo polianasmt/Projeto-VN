@@ -25,7 +25,7 @@ define gui.show_name = True
 
 ## A versão do jogo.
 
-define config.version = "0.1.2"
+define config.version = "0.1.3"
 
 
 ## Texto que é colocado na tela "Sobre" do jogo. Coloque o texto entre aspas
