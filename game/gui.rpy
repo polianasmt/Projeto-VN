@@ -55,8 +55,11 @@ define gui.muted_color = '#a366a3'
 define gui.hover_muted_color = '#c199c1'
 
 ## As cores usadas para o diálogo e o texto da opção de menu.
-define gui.text_color = '#4a3b32'
-define gui.interface_text_color = '#3f3945'
+define gui.text_color = '#3b2f2f'
+define gui.interface_text_color = '#4a3f3a'
+define gui.name_text_color = '#8d1d71'
+define gui.idle_color = '#5c4b45'
+define gui.hover_color = '#c97b3e'
 
 
 ## Fontes e tamanhos de fonte ##################################################
@@ -107,7 +110,7 @@ define gui.main_menu_background = im.Scale(
 ## vez.
 
 ## A altura da caixa de texto que contém o diálogo.
-define gui.textbox_height = 340
+define gui.textbox_height = 270
 
 ## O posicionamento da caixa de texto verticalmente na tela. 0,0 é a parte
 ## superior, 0,5 é o centro e 1,0 é a parte inferior.
@@ -117,8 +120,8 @@ define gui.textbox_yalign = 1.0
 ## O posicionamento do nome do personagem que fala, em relação à caixa de texto.
 ## Pode ser um número inteiro de pixels a partir da esquerda ou do topo, ou 0,5
 ## para o centro.
-define gui.name_xpos = 320
-define gui.name_ypos = 25
+define gui.name_xpos = 215
+define gui.name_ypos = -42
 
 ## O alinhamento horizontal do nome do personagem. Pode ser 0,0 para alinhado à
 ## esquerda, 0,5 para centralizado e 1,0 para alinhado à direita.
@@ -126,12 +129,12 @@ define gui.name_xalign = 0.0
 
 ## A largura, a altura e as bordas da caixa que contém o nome do caractere ou
 ## Nenhum para dimensioná-la automaticamente.
-define gui.namebox_width = None
-define gui.namebox_height = None
+define gui.namebox_width = 340
+define gui.namebox_height = 64
 
 ## As bordas da caixa que contém o nome do personagem, na ordem esquerda,
 ## superior, direita e inferior.
-define gui.namebox_borders = Borders(5, 5, 5, 5)
+define gui.namebox_borders = Borders(10, 5, 10, 5)
 
 ## Se for True, o plano de fundo da caixa de nome será lado a lado; se for
 ## False, o plano de fundo da caixa de nome será dimensionado.
@@ -146,9 +149,9 @@ define gui.namebox_tile = False
 
 ## Diálogo #####################################################################
 
-define gui.dialogue_xpos = 320
-define gui.dialogue_ypos = 100
-define gui.dialogue_width = 1220
+define gui.dialogue_xpos = 220
+define gui.dialogue_ypos = 48
+define gui.dialogue_width = 1480
 define gui.dialogue_text_xalign = 0.0
 
 ## A largura máxima do texto da caixa de diálogo, em pixels.

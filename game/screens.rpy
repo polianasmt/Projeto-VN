@@ -132,31 +132,23 @@ style namebox_label is say_label
 
 style window:
     xalign 0.5
-    xfill True
-    yalign gui.textbox_yalign
-    ysize gui.textbox_height
-
-    background Transform("gui/textbox.png", xsize=1920, ysize=gui.textbox_height)
-    #xalign 0.5
-    #fill True
-    #yalign gui.textbox_yalign
-    #ysize gui.textbox_height
-
-    #background Transform("gui/textbox.png", crop=(0, 110, 4096, 835), zoom=0.46875, xalign=0.5, yalign=1.0)
+    xsize 1600
+    yalign 1.0
+    yoffset -5   # se quiser encostar totalmente embaixo, apague esta linha
+    ysize 270
+    background Image("gui/textbox.png")
 
 style namebox:
-    xpos 150
-    xanchor 0.0
-    ypos 30
-    xsize gui.namebox_width
-    ysize gui.namebox_height
-
-    background Frame("gui/namebox.png", gui.namebox_borders, tile=gui.namebox_tile, xalign=gui.name_xalign)
+    xpos 60
+    ypos -44
+    xsize 340
+    ysize 64
+    background Image("gui/namebox.png")
     padding gui.namebox_borders.padding
 
 style say_label:
     properties gui.text_properties("name", accent=True)
-    xalign gui.name_xalign
+    xalign 0.5
     yalign 0.5
 
 style say_dialogue:
