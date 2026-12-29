@@ -215,3 +215,7 @@ init python:
 ## separados por uma barra.
 
 # define build.itch_project = "renpytom/test-project"
+define config.mouse = {
+    "default": [ ("gui/cursor.png", 0, 0) ],
+    #"button":  [ ("gui/cursor_hover.png", 0, 0) ],
+}

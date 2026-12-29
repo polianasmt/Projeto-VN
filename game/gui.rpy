@@ -55,7 +55,7 @@ define gui.muted_color = '#a366a3'
 define gui.hover_muted_color = '#c199c1'
 
 ## As cores usadas para o diálogo e o texto da opção de menu.
-define gui.text_color = '#3f3945'
+define gui.text_color = '#4a3b32'
 define gui.interface_text_color = '#3f3945'
 
 
@@ -71,7 +71,7 @@ define gui.name_text_font = "DejaVuSans.ttf"
 define gui.interface_text_font = "DejaVuSans.ttf"
 
 ## O tamanho do texto normal do diálogo.
-define gui.text_size = 33
+define gui.text_size = 35
 
 ## O tamanho dos nomes dos caracteres.
 define gui.name_text_size = 45
@@ -107,7 +107,7 @@ define gui.main_menu_background = im.Scale(
 ## vez.
 
 ## A altura da caixa de texto que contém o diálogo.
-define gui.textbox_height = 278
+define gui.textbox_height = 340
 
 ## O posicionamento da caixa de texto verticalmente na tela. 0,0 é a parte
 ## superior, 0,5 é o centro e 1,0 é a parte inferior.
@@ -117,8 +117,8 @@ define gui.textbox_yalign = 1.0
 ## O posicionamento do nome do personagem que fala, em relação à caixa de texto.
 ## Pode ser um número inteiro de pixels a partir da esquerda ou do topo, ou 0,5
 ## para o centro.
-define gui.name_xpos = 360
-define gui.name_ypos = 0
+define gui.name_xpos = 320
+define gui.name_ypos = 25
 
 ## O alinhamento horizontal do nome do personagem. Pode ser 0,0 para alinhado à
 ## esquerda, 0,5 para centralizado e 1,0 para alinhado à direita.
@@ -146,14 +146,11 @@ define gui.namebox_tile = False
 
 ## Diálogo #####################################################################
 
-define gui.dialogue_xpos = 140
-define gui.dialogue_ypos = 70
-define gui.dialogue_width = 1640
+define gui.dialogue_xpos = 320
+define gui.dialogue_ypos = 100
+define gui.dialogue_width = 1220
 define gui.dialogue_text_xalign = 0.0
 
-define gui.name_xpos = 140
-define gui.name_ypos = 10
-define gui.name_xalign = 0.0
 ## A largura máxima do texto da caixa de diálogo, em pixels.
 #define gui.dialogue_width = 1116
 

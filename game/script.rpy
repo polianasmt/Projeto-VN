@@ -26,7 +26,7 @@ image ryu sorrindo = "ryu/ryu_sorrindo.png"
 image ryu piscando sorrindo = "ryu/ryu_sorrindo_piscando.png"
 image ryu olhos fechados = "ryu/ryu_olhos_fechados.png"
 image bg normal = "bg/bg.jpg"
-image escritorio noite = "bg/escritorio.jpg"
+image escritorio noite = "bg/escritorio_noite.png"
 
 # The game starts here.
 
@@ -34,17 +34,18 @@ label start:
 
     # Show a background. This uses a placeholder by default, but you can
     # add a file (named either "bg room.png" or "bg room.jpg") to the
-    # images directory to show it.
+    # images directory to show it.R
     play music "audio/BG2.mp3" volume 0.2
     scene escritorio noite:
-        zoom 1.6
+        xysize (1920, 1080)
+        fit "cover"
         
     # This shows a character sprite. A placeholder is used, but you can
     # replace it by adding a file named "ryu happy.png" to the images
     # directory.
 
     #show ryu normal at centro
-    # These display lines of dialogue.
+    # These display lines of dialogue.R
 
     #r "Estou aprendendo a criar meu primeiro projeto no ren py"
 
@@ -73,8 +74,8 @@ label start:
     "Era um dia comum de trabalho, meu expediente estava prestes a terminar. Eu estava ansiosa para ir para casa e descansar, mas antes disso, 
     precisava enfrentar a tempestade la fora."
 
-    show protagonista normal at centro_teste
-    with dissolve   
+    #show protagonista normal at centro_teste
+    #with dissolve   
 
     p "Preciso me apressar, não quero me molhar na chuva."
     return

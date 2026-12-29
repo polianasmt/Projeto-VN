@@ -100,12 +100,6 @@ screen say(who, what):
 
     window:
         id "window"
-        xsize 1920
-        ysize 240
-        xalign 0.5
-        yalign 1.0
-        yoffset -45
-        background Transform("gui/textbox.png", xsize=1920, ysize=240)
 
         if who is not None:
 
@@ -142,13 +136,19 @@ style window:
     yalign gui.textbox_yalign
     ysize gui.textbox_height
 
-    background Image("gui/textbox.png", xalign=0.5, yalign=1.0)
+    background Transform("gui/textbox.png", xsize=1920, ysize=gui.textbox_height)
+    #xalign 0.5
+    #fill True
+    #yalign gui.textbox_yalign
+    #ysize gui.textbox_height
+
+    #background Transform("gui/textbox.png", crop=(0, 110, 4096, 835), zoom=0.46875, xalign=0.5, yalign=1.0)
 
 style namebox:
-    xpos gui.name_xpos
-    xanchor gui.name_xalign
+    xpos 150
+    xanchor 0.0
+    ypos 30
     xsize gui.namebox_width
-    ypos gui.name_ypos
     ysize gui.namebox_height
 
     background Frame("gui/namebox.png", gui.namebox_borders, tile=gui.namebox_tile, xalign=gui.name_xalign)
@@ -161,12 +161,20 @@ style say_label:
 
 style say_dialogue:
     properties gui.text_properties("dialogue")
-
-    xpos gui.dialogue_xpos
-    xsize gui.dialogue_width
+    xpos 150
     ypos gui.dialogue_ypos
+    xsize gui.dialogue_width
+    text_align 0.0
 
     adjust_spacing False
+
+    #properties gui.text_properties("dialogue")
+    #xpos 150
+    #ypos 155
+    #xsize gui.dialogue_width
+
+
+    #adjust_spacing False
 
 ## Tela de entrada #############################################################
 ##
@@ -249,18 +257,49 @@ screen quick_menu():
 
     if quick_menu:
 
+        ## Bloco da esquerda (termina antes da patinha)
         hbox:
             style_prefix "quick"
-            style "quick_menu"
+            xanchor 1.0
+            xpos 830
+            yalign 1.0
+            yoffset -22
 
             textbutton _("Voltar") action Rollback()
             textbutton _("Histórico") action ShowMenu('history')
             textbutton _("Pular") action Skip() alternate Skip(fast=True, confirm=True)
             textbutton _("Auto") action Preference("auto-forward", "toggle")
             textbutton _("Salvar") action ShowMenu('save')
+
+        ## Bloco da direita (começa depois da patinha)
+        hbox:
+            style_prefix "quick"
+            xanchor 0.0
+            xpos 1090
+            yalign 1.0
+            yoffset -22
+
             textbutton _("Salvar rápido") action QuickSave()
             textbutton _("Carregar rápido") action QuickLoad()
             textbutton _("Opções") action ShowMenu('preferences')
+
+    #if quick_menu:
+
+        #hbox:
+           #style_prefix "quick"
+            #style "quick_menu"
+            #xalign 0.5
+            #yalign 1.0
+            #yoffset -25
+
+            #textbutton _("Voltar") action Rollback()
+            #textbutton _("Histórico") action ShowMenu('history')
+            #textbutton _("Pular") action Skip() alternate Skip(fast=True, confirm=True)
+            #textbutton _("Auto") action Preference("auto-forward", "toggle")
+            #textbutton _("Salvar") action ShowMenu('save')
+            #textbutton _("Salvar rápido") action QuickSave()
+            #textbutton _("Carregar rápido") action QuickLoad()
+            #textbutton _("Opções") action ShowMenu('preferences')
 
 
 ## Esse código garante que a tela quick_menu seja exibida no jogo, sempre que o
