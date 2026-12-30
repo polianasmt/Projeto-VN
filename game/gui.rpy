@@ -149,9 +149,9 @@ define gui.namebox_tile = False
 
 ## Diálogo #####################################################################
 
-define gui.dialogue_xpos = 220
+define gui.dialogue_xpos = 80
 define gui.dialogue_ypos = 48
-define gui.dialogue_width = 1480
+define gui.dialogue_width = 1440
 define gui.dialogue_text_xalign = 0.0
 
 ## A largura máxima do texto da caixa de diálogo, em pixels.

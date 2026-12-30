@@ -153,7 +153,7 @@ style say_label:
 
 style say_dialogue:
     properties gui.text_properties("dialogue")
-    xpos 150
+    xpos gui.dialogue_xpos
     ypos gui.dialogue_ypos
     xsize gui.dialogue_width
     text_align 0.0
