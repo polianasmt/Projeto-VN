@@ -22,15 +22,15 @@ Este repositório foi criado principalmente para estudar:
 ## ✨ Status
 
 🚧 Projeto em desenvolvimento.
-### V 0.1.1
+### V 0.1.4
 
 Atualmente estou estudando e implementando:
 
 - [x] Criação do projeto no Ren'Py
 - [x] Diálogos básicos
-- [x] Sprite do Ryu
-- [x] Side image da protagonista
-- [x] Troca de expressões
+- [ ] Sprite do Ryu
+- [ ] Side image da protagonista
+- [ ] Troca de expressões
 - [ ] Música de fundo
 - [x] Customização inicial do menu
 - [ ] Sistema de escolhas
@@ -45,11 +45,6 @@ Atualmente estou estudando e implementando:
 
 Ryu é um personagem de aparência delicada e misteriosa, com cabelos claros, olhos verdes e traços felinos.  
 Ele possui uma personalidade calma, provocadora e difícil de interpretar.
-
-### Protagonista
-
-A protagonista é a personagem principal da visual novel.  
-Ela aparece como side image durante os diálogos e será usada para testar expressões, emoções e reações durante a narrativa.
 
 ## Tecnologias utilizadas
 
