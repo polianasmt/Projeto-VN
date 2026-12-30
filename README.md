@@ -61,7 +61,7 @@ Ela aparece como side image durante os diálogos e será usada para testar expre
 ## Como executar
 1. Baixe e instale o Ren'Py.
 2. Clone este repositório:
-git clone https://github.com/seu-usuario/seu-repositorio.git
+git clone https://github.com/polianasmt/Projeto-VN.git
 3. Abra o Ren'Py Launcher.
 4. Selecione a pasta do projeto.
 5. Clique em Launch Project.
