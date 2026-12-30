@@ -25,7 +25,7 @@ define gui.show_name = True
 
 ## A versão do jogo.
 
-define config.version = "0.1.3"
+define config.version = "0.1.4"
 
 
 ## Texto que é colocado na tela "Sobre" do jogo. Coloque o texto entre aspas
@@ -217,5 +217,5 @@ init python:
 # define build.itch_project = "renpytom/test-project"
 define config.mouse = {
     "default": [ ("gui/cursor.png", 0, 0) ],
-    #"button":  [ ("gui/cursor_hover.png", 0, 0) ],
+    "button":  [ ("gui/cursor_hoover.png", 0, 0) ],
 }

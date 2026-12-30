@@ -9,7 +9,7 @@ if base.size != (w, h):
     base = base.resize((w, h), Image.Resampling.LANCZOS)
 
 # 2. Cria a máscara arredondada + transparência (220 = ~86% opaco, igual ao antes)
-opacidade = 190  # baixe para 190 se quiser mais transparente, ou suba para 235
+opacidade = 170  # baixe para 190 se quiser mais transparente, ou suba para 235
 mask = Image.new("L", (w, h), 0)
 mdraw = ImageDraw.Draw(mask)
 mdraw.rounded_rectangle([0, 0, w - 1, h - 1], radius=32, fill=opacidade)

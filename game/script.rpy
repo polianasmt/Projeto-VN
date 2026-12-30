@@ -77,5 +77,7 @@ label start:
     #show protagonista normal at centro_teste
     #with dissolve   
 
-    p "Preciso me apressar, não quero me molhar na chuva."
+    #p "Preciso me apressar, não quero me molhar na chuva."
+
+    p "lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
     return
